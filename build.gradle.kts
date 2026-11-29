@@ -26,7 +26,7 @@ repositories {
     }
     maven {
         name = "CodeMC"
-        url = uri("https://repo.codemc.org/repository/maven-public/")
+        url = uri("https://repo.codemc.io/repository/maven-public/")
     }
     maven {
         name = "JitPack"
@@ -62,7 +62,7 @@ tasks.compileJava.configure {
     options.release.set(8)
 }
 
-version = "2.9.13"
+version = "2.9.13.0"
 
 tasks.named<Copy>("processResources") {
     filesMatching("plugin.yml") {
